@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VillaReatina Online</title>
+    <style>
+        /* STILE GENERALE */
+        body {
+            background-color: #050505;
+            color: #eee;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            padding: 80px 0;
+            border-bottom: 1px solid #222;
+        }
+        h1 {
+            font-size: 3.5rem;
+            letter-spacing: -3px;
+            text-transform: uppercase;
+            margin: 0;
+        }
+        h2 {
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            color: #daffde; /* Verde tecnico */
+            letter-spacing: 3px;
+            margin: 80px 0 40px 0;
+            border-left: 5px solid #daffde;
+            padding-left: 15px;
+        }
+
+        /* SEZIONE FOCUS CENTRO SOCIALE */
+        .centro-focus {
+            background: #0a0a0a;
+            padding: 30px;
+            border: 1px solid #daffde22;
+            margin-top: 40px;
+        }
+        .centro-description {
+            color: #888;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        /* GRID E CARTE */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #111;
+            border: 1px solid #222;
+            overflow: hidden;
+            transition: transform 0.2s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #444;
+        }
+        .card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            display: block;
+            filter: grayscale(10%);
+        }
+        .card-info {
+            padding: 15px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            font-weight: bold;
+            background: #111;
+            letter-spacing: 1px;
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 100px 0;
+            font-size: 0.75rem;
+            color: #444;
+            letter-spacing: 3px;
+            border-top: 1px solid #222;
+            margin-top: 100px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>VILLAREATINA ONLINE</h1>
+        <p style="color: #555; margin-top: 10px; letter-spacing: 2px;">ARCHIVIO DIGITALE • RIETI</p>
+    </header>
+
+    <section id="focus-centro" class="centro-focus">
+        <h2>IL CENTRO SOCIALE</h2>
+        <p class="centro-description">Il quartier generale: edificio rosa, campetto e panchine.</p>
+        <div class="grid">
+            <div class="card">
+                <img src="il centro sociale.jpg" alt="Centro Sociale 1">
+                <div class="card-info">Il Centro Sociale</div>
+            </div>
+            <div class="card">
+                <img src="il centro sociale 2.jpg" alt="Centro Sociale 2">
+                <div class="card-info">Situazione Notte</div>
+            </div>
+            <div class="card">
+                <img src="il centro sociale 3.jpg" alt="Centro Sociale 3">
+                <div class="card-info">Dettagli / Identità</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="luoghi">
+        <h2>Punti di Riferimento</h2>
+        <div class="grid">
+            <div class="card"><img src="i portici.jpg"><div class="card-info">I Portici</div></div>
+            <div class="card"><img src="i palazzoni storici.jpg"><div class="card-info">I Palazzoni Storici</div></div>
+            <div class="card"><img src="la chiesetta.jpg"><div class="card-info">La Chiesetta</div></div>
+            <div class="card"><img src="la piazetta.jpg"><div class="card-info">La Piazzetta</div></div>
+            <div class="card"><img src="il bar.jpg"><div class="card-info">Il Bar (Beppe)</div></div>
+            <div class="card"><img src="la vecchia scuola.jpg"><div class="card-info">La Majorana</div></div>
+            <div class="card"><img src="gabbiano.jpg"><div class="card-info">Murales Gabbiano</div></div>
+        </div>
+    </section>
+
+    <section id="personaggi">
+        <h2>I Ragazzi</h2>
+        <div class="grid">
+            <div class="card"><img src="ayman.jpg"><div class="card-info">Ayman</div></div>
+            <div class="card"><img src="andrea.jpg"><div class="card-info">Andrea</div></div>
+            <div class="card"><img src="yassine.jpg"><div class="card-info">Yassine</div></div>
+            <div class="card"><img src="hazem.jpg"><div class="card-info">Hazem</div></div>
+            <div class="card"><img src="lukittu.jpg"><div class="card-info">Luca (Lukittu)</div></div>
+            <div class="card"><img src="pietro.jpg"><div class="card-info">Pietro</div></div>
+            <div class="card"><img src="francesco.jpg"><div class="card-info">Francesco</div></div>
+            <div class="card"><img src="ritish.jpg.png"><div class="card-info">Ritish</div></div>
+            <div class="card"><img src="emiliano.jpg.png"><div class="card-info">Emiliano</div></div>
+            <div class="card"><img src="daniele.jpg"><div class="card-info">Daniele</div></div>
+        </div>
+    </section>
+
+    <div class="footer">
+        VILLA REATINA ONLINE • DISCREZIONE MINIMALE • 2026
+    </div>
+</div>
+
+</body>
+</html>
